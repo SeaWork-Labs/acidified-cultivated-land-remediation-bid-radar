@@ -1,0 +1,19 @@
+display_name: "酸化耕地治理招投标商机雷达"
+display_name_en: "Acidified Cultivated Land Remediation Bid Radar"
+short_description: "发现酸化耕地治理商机，核验调理剂种类、pH提升目标、施工与监测资质"
+description: "查询以酸化耕地治理（针对土壤酸化、提升耕地pH与地力、改善农业生产条件的专项治理工程，含酸化土壤调理、石灰与碱性改良剂施用、有机肥与绿肥培肥、测土配方施肥、秸秆还田、耕地质量监测与评定）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额与主体筛选；默认全国近30天第1页，分析默认近6个月样本。区分土壤酸化调理、有机培肥与绿肥还田、测土配方与施肥优化、耕地质量监测四类措施；仅写「土壤改良」「耕地质量」「土壤调理」而未披露是酸化耕地治理，还是盐碱地治理、矿山生态修复、工业场地修复、土壤普查、高标准农田新建、耕地提质改造或同词异义品类的，标「酸化治理标的待核验」；未披露具体调理剂、改良措施、pH目标、施工与监测资质的标「治理措施待核验」。工程内容、规模、资质与计价以公告原文为准，不预设、不推断，不代为选型或投标。排除盐碱地治理、矿山修复、场地修复、土壤普查、农田水利、公路市政、房地产开发、建设用地整理等跨域项目。"
+default_prompt: "使用 $acidified-cultivated-land-remediation-bid-radar 查找酸化耕地治理商机，并依据公告核验调理剂种类、pH提升目标、施工与监测资质。"
+examples_zh:
+  - "查全国近30天酸化耕地治理项目的招标公告，先看第1页。"
+  - "核验这份酸化耕地治理公告是否写明调理剂种类、pH提升目标、施工与监测资质要求。"
+  - "分析近6个月酸化耕地治理公告的地区分布，区分土壤酸化调理、有机培肥与绿肥还田、测土配方施肥、耕地质量监测四类措施，说明样本范围与限制。"
+examples_en:
+  - "Find acidified cultivated land remediation tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this acidified land remediation tender states the conditioner type, pH target, construction and monitoring qualification requirements."
+  - "Analyze the regional distribution of acidified land remediation notices over the last six months, separating soil conditioning, organic fertilization, formula farming and quality monitoring, and state the sample limits."
+interface:
+  display_name: "酸化耕地治理招投标商机雷达"
+  short_description: "发现酸化耕地治理商机，核验调理剂种类、pH提升目标、施工与监测资质"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $acidified-cultivated-land-remediation-bid-radar 查找并核验酸化耕地治理商机。"
